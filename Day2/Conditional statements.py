@@ -10,16 +10,16 @@ is true or false. The main conditional statements are:"""
 #     print("Not eligible to vote")
 
 # python
-# try:
-#     age = int(input("Enter the age of voter: "))
-#     if age < 0:
-#         print("Invalid input")
-#     elif age >= 18:
-#         print("Eligible to vote")
-#     else:
-#         print("Not eligible to vote")
-# except ValueError:
-#     print("Invalid input")
+try:
+    age = int(input("Enter the age of voter: "))
+    if age < 0:
+        print("Invalid input")
+    elif age >= 18:
+        print("Eligible to vote")
+    else:
+        print("Not eligible to vote")
+except ValueError:
+    print("Invalid input")
 
 # is_temperature_rising=True
 # temp = int(input("Enter the temperature:"))
