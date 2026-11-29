@@ -16,10 +16,10 @@ b=int(input("enter Number2:"))
 print(a+b) #12
 print(type(a))
 
-# a=input("enter Number1:")
-# b=input("enter Number2:")
-# print(int(a)+int(b)) #12
-# print(type(a))
+a=input("enter Number1:")
+b=input("enter Number2:")
+print(int(a)+int(b)) #12
+print(type(a))
 
 name=input(prompt)
 print(name)
